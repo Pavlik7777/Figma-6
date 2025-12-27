@@ -1,0 +1,429 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face{
+    font-family: "Cormorant";
+    src: url(fonts/CormorantGaramond-Bold.ttf);
+}
+@font-face{
+    font-family: "Heading";
+    src: url(fonts/heading.ttf);
+}
+.back{
+    background-image: url(Hero.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+header{
+    width: 98vw;
+    height: 18vh;
+}
+nav{
+    width: 99vw;
+    height: 70%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav .ff{
+    color: white;
+    width: 10vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 20px;
+}
+ul{
+    width: 38%;
+    height: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(44, 35, 35, 0.5);
+    border-radius: 20px;
+}
+ul li {
+    list-style: none;
+}
+ul li a {
+    text-decoration: none;
+    color: grey;
+}
+ul li a:hover{
+    color: white;
+}
+.hoho{
+    width: 120px;
+    height: 40px;
+    background-color: #F4C73F;
+    border-radius: 30px;
+    border: 1px solid #F4C73F;
+}
+.rox{
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+}
+.gogo{
+    width: 80vw;
+    height: 38vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.gogo h1{
+    display: flex;
+    justify-content: center;
+    font-family: "Heading", sans-serif;
+    font-size: 65px;
+    width: 37vw;
+    height: 12vh;
+    text-align: center;
+}
+.gogo img{
+    width: 260px;
+    height: 75px;
+    position: relative;
+}
+.fox{
+    height: 10vh;
+}
+.fox p{
+    width: 40vw;
+    font-size: 20px;
+    text-align: center;
+    font-family: "Cormorant", sans-serif;
+}
+.gow{
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+}
+.hol{
+    width: 75vw;
+    display: flex;
+    justify-content: space-around;
+}
+.cow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.cow h1{
+    font-size: 45px;
+    height: 7vh;
+}
+.dfg{
+    width: 99vw;
+    height: 17vh;
+    display: flex;
+    justify-content: center;
+}
+.man{
+    width: 65vw;
+    display: flex;
+    justify-content: space-around;
+}
+.klop{
+    width: 30vw;
+    display: flex;
+    justify-content: space-around;
+}
+.dol{
+    display: flex;
+    justify-content: space-around;
+    height: 5vh;
+    align-items: center;
+}
+.dol h1{
+    font-size: 25px;
+}
+.bol button{
+    width:113px;
+    height: 32px;
+    background-color: #F5F5F5;
+    color: black;
+    font-size: 12px;
+    border-radius: 30px;
+    border: 1px solid #F5F5F5;
+    position: relative;
+    left: 2vw;
+}
+.bol .pi{
+    font-size: 17px;
+    color: #575757;
+    width: 18vw;
+}
+.pict{
+    width: 156px;
+    height: 156px;
+}
+.dru{
+    background-color: rgba(207, 207, 209, 0.753);
+    border-radius: 20px;
+    height: 50px;
+    width: 33vw;
+}
+.dru .loas a:hover{
+    color: black;
+}
+.gfd{
+    width: 99vw;
+    height: 25vh;
+    display: flex;
+    justify-content: center;
+}
+.Realt{
+    background-color: #01101D;
+    height: 90vh;
+}
+.talk{
+    color: white;
+    width: 99vw;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 100;
+}
+.talk_container{
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+}
+.talk_container h1{
+    font-size: 45px;
+}
+.talk_container p{
+    font-size: 16px;
+    text-align: center;
+}
+.golem{
+    width: 99vw;
+    height: 55vh;
+    display: flex;
+    justify-content: space-around;
+}
+.adidas{
+    width: 67vw;
+    display: flex;
+    justify-content: space-around;
+}
+.mis{
+    background-image: url(фон1.png);
+    width: 397px;
+    height: 444px;
+    border-radius: 20px;
+}
+.mis_container{
+    position: relative;
+    top: 27vh;
+    left: 0.5vw;
+    width: 380px;
+    height: 164px;
+    background-color: #FDFDFD;
+    border-radius: 30px;
+}
+.mis_container p{
+    position: relative;
+    left: 0.6vw;
+    font-size: 18px;
+    width: 18vw;
+    height: 9vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mis_container h2{
+    font-size: 21px;
+    width: 8vw;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+}
+.mis_container h3{
+    color: #575757;
+    font-size: 16px;
+    width: 5.7vw;
+    display: flex;
+    justify-content: center;
+}
+.sim{
+    background-image: url(фон2.png);
+    width: 397px;
+    height: 444px;
+    border-radius: 20px;
+}
+.sim_container{
+    position: relative;
+    top: 27vh;
+    left: 0.5vw;
+    width: 380px;
+    height: 164px;
+    background-color: #FDFDFD;
+    border-radius: 30px;
+}
+.sim_container p{
+    position: relative;
+    left: 0.6vw;
+    font-size: 18px;
+    width: 18vw;
+    height: 9vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sim_container h2{
+    font-size: 21px;
+    width: 8vw;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+}
+.sim_container h3{
+    color: #575757;
+    font-size: 16px;
+    width: 7vw;
+    display: flex;
+    justify-content: center;
+}
+.zim{
+    background-image: url(фон3.png);
+    width: 397px;
+    height: 444px;
+    border-radius: 20px;
+}
+.zim_container{
+    position: relative;
+    top: 27vh;
+    left: 0.5vw;
+    width: 380px;
+    height: 164px;
+    background-color: #FDFDFD;
+    border-radius: 30px;
+}
+.zim_container p{
+    position: relative;
+    left: 0.6vw;
+    font-size: 18px;
+    width: 18vw;
+    height: 9vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.zim_container h2{
+    font-size: 21px;
+    width: 8vw;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+}      
+.zim_container h3{
+    color: #575757;
+    font-size: 16px;
+    width: 6vw;
+    display: flex;
+    justify-content: center;
+}
+.line{
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+}
+.ine{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 70vw;
+}
+.butt{
+    width: 8vw;
+    display: flex;
+    justify-content: space-around;
+}
+.end{
+    background-color: #01101D;
+    height: 90vh;
+}
+.bibi{
+    width: 99vw;
+    height: 40vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+select{
+    position: relative;
+   left:5px;
+}
+.r input{
+    position: relative;
+}
+.jyk h1{
+    width: 20vw;
+    height: 16vh;
+    font-size: 45px;
+    font-weight: 500;
+}
+.jyk button{
+    width:150px;
+    font-size: 18px;
+    height: 48px;
+    border-radius: 30px;
+    border: 1px solid #F4C73F;
+    background-color: #F4C73F;
+}
+.goto{
+    width: 5vw;
+    font-size: 22px;
+    color: #A5A5A5;
+    line-height: 45px;
+}
+.wolo{
+    font-size: 22px;
+    color: #A5A5A5;
+    height: 24vh;
+}
+.qwe{
+    width: 99vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+}
+.qwe_container{
+    width: 78vw;
+    display: flex;
+    justify-content: space-between;
+    color: #A5A5A5;
+}
+.qwe_container .Plati{
+    font-size: 20px;
+}
+.Poli{
+    display: flex;
+    justify-content: space-around;
+    width: 15vw;
+}
+.Poli h2{
+    font-size: 20px;
+}
+.Poli p{
+    font-size: 20px;
+}
+.lologo{
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+}

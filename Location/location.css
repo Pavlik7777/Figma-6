@@ -1,0 +1,474 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face{
+    font-family: "Cormorant";
+    src: url(fonts/CormorantGaramond-Bold.ttf);
+}
+@font-face{
+    font-family: "Heading";
+    src: url(fonts/heading.ttf);
+}
+.back{
+    background-image: url(Hero.png);
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+header{
+    width: 98vw;
+    height: 18vh;
+}
+nav{
+    width: 99vw;
+    height: 70%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav .ff{
+    color: white;
+    width: 10vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 20px;
+}
+ul{
+    width: 38%;
+    height: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(44, 35, 35, 0.5);
+    border-radius: 20px;
+}
+ul li {
+    list-style: none;
+}
+ul li a {
+    text-decoration: none;
+    color: grey;
+}
+ul li a:hover{
+    color: white;
+}
+.hoho{
+    width: 120px;
+    height: 40px;
+    background-color: #F4C73F;
+    border-radius: 30px;
+    border: 1px solid #F4C73F;
+}
+.rox{
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+}
+.gogo{
+    width: 80vw;
+    height: 30vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+}
+.gogo h1{
+    display: flex;
+    justify-content: center;
+    font-family: "Heading", sans-serif;
+    font-size: 50px;
+    width: 37vw;
+    text-align: center;
+}
+.gogo img{
+    width: 260px;
+    height: 75px;
+    position: relative;
+}
+.fox{
+    height: 10vh;
+    display: flex;
+    align-items: center;
+}
+.fox p{
+    width: 40vw;
+    font-size: 20px;
+    text-align: center;
+    font-family: "Cormorant", sans-serif;
+}
+.Contact{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 600px;
+    height: 653px;
+    border-radius: 20px;
+    box-shadow: -1px 10px 10px 10px gray;
+}
+.Contact h1{
+    width: 28vw;
+    height: 10vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.name{
+    width: 550px;
+    height: 50px;
+    border-radius: 30px;
+    border: 1px solid gray;
+}
+.name p{
+    width: 6vw;
+    display: flex;
+    justify-content: center;
+    color: #575757;
+}
+.name h2{
+    width: 9vw;
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 100;
+}
+.os{
+    width: 99vw;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.jol{
+    width: 70vw;
+    display: flex;
+    justify-content: space-around;
+}
+.Usa{
+    width: 550px;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 30px;
+    border: 1px solid gray;
+}
+.Usa img{
+    width: 16px;
+    height: 16px;
+}
+.Usa .plov{
+    width: 70px;
+    display: flex;
+    justify-content: center;
+}
+.Phonn{
+    width: 400px;
+}
+.Phonn h2{
+    display: flex;
+    justify-content:start;
+    font-weight: 400;
+    font-size: 17px;
+}
+.Phonn p{
+    display: flex;
+    justify-content:start;
+}
+.q{
+    height: 8vh;
+}
+.r{
+    height: 8vh;
+}
+.g{
+    height: 8vh;
+}
+.none{
+    width: 550px;
+    height: 50px;
+    border-radius: 30px;
+    border: 1px solid gray;
+}
+.none p{
+    width: 5vw;
+    display: flex;
+    justify-content: center;
+    color: #575757;
+}
+.none h2{
+    width: 9.3vw;
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 100;
+}
+.spec{
+    width: 550px;
+    height: 170px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    border-radius: 30px;
+    border: 1px solid gray;
+}
+.spec p{
+    width: 8.4vw;
+    height: 2vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #575757;
+}
+.spec h2{
+    width: 9.3vw;
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 100;
+}
+.chec{
+    width: 28vw;
+    height: 8vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.chec p{
+    font-size: 19px;
+    width: 28vw;
+}
+.zero{
+    width: 24px;
+    height: 24px;
+}
+.Sends{
+    width: 550px;
+    height: 48px;
+    background-color: #F4C73F;
+    font-size: 16px;
+    border-radius: 30px;
+    border:  1px solid #F4C73F;
+}
+.from{
+    width: 30vw;
+}
+.from h1{
+    font-size: 45px;
+    width: 27vw;
+    height: 12vh;
+    font-weight: 100;
+}
+.from .savo{
+    color: #575757;
+    width: 27vw;
+    height: 7vh;
+    font-size: 16px;
+}
+.oloc{
+    width: 25vw;
+    display: flex;
+    justify-content: space-around;
+}
+.oloc_container h2{
+    width: 8vw;
+    height: 4vh;
+    font-size: 24px;
+    font-weight: 100;
+}
+.oloc_container p{
+    width: 12vw;
+    font-size: 16px;
+    color: #575757;
+}
+.phnu h2{
+    font-weight: 100;
+    font-size: 24px;
+    height: 4vh;
+}
+.phnu p{
+    color: #575757;
+}
+.emala{
+    width: 25vw;
+    display: flex;
+    justify-content: space-around;
+}
+.emala_container{
+    width: 30vw;
+}
+.emala_container h2{
+    width: 10vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 500;
+    height: 7vh;
+}
+.emala_container p{
+    width: 9.2vw;
+    display: flex;
+    justify-content: center;
+    color: #575757;
+}
+.Openg{
+    width: 12vw;
+}
+.Openg h2{
+    font-size: 24px;
+    font-weight: 400;
+    height: 4vh;
+}
+.Openg .ga{
+    width: 14vw;
+    height: 5vh;
+    color: #575757;
+}
+.mus{
+    width: 99vw;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+}
+.mapa{
+    width: 70vw;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+}
+.croos{
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+}
+.croos_container{
+    width: 70vw;
+    display: flex;
+    justify-content: space-around;
+}
+.Across{
+    width: 23vw;
+    height: 25vh;
+}
+.Across h1{
+    font-size: 41px;
+    font-weight: 400;
+    width: 20vw;
+}
+.Across p{
+    color: #575757;
+    font-size: 20px;
+    width: 19vw;
+}
+.France{
+    width: 22vw;
+    height: 30vh;
+}
+.France h2{
+    width: 20vw;
+    height: 4vh;
+    font-size: 20px;
+    font-weight: 500;
+}
+.France p{
+    width: 9.9vw;
+    height: 5vh;
+    font-size: 16px;
+    color: #575757;
+}
+.Alpes{
+    width: 22vw;
+    height:30vh ;
+}
+.Alpes h2{
+    width: 20vw;
+    height: 4vh;
+    font-size: 20px;
+    font-weight: 500;
+}
+.Alpes p{
+    width: 9.3vw;
+    height: 5vh;
+    font-size: 16px;
+    color: #575757;
+}
+.end{
+    background-color: #01101D;
+}
+.bibi{
+    width: 99vw;
+    height: 40vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+select{
+    position: relative;
+   left:5px;
+}
+.r input{
+    position: relative;
+}
+.jyk h1{
+    width: 20vw;
+    height: 16vh;
+    font-size: 45px;
+    font-weight: 500;
+}
+.jyk button{
+    width:150px;
+    font-size: 18px;
+    height: 48px;
+    border-radius: 30px;
+    border: 1px solid #F4C73F;
+    background-color: #F4C73F;
+}
+.goto{
+    width: 5vw;
+    font-size: 22px;
+    color: #A5A5A5;
+    line-height: 45px;
+}
+.wolo{
+    font-size: 22px;
+    color: #A5A5A5;
+    height: 24vh;
+}
+.qwe{
+    width: 99vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+}
+.qwe_container{
+    width: 78vw;
+    display: flex;
+    justify-content: space-between;
+    color: #A5A5A5;
+}
+.qwe_container .Plati{
+    font-size: 20px;
+}
+.Poli{
+    display: flex;
+    justify-content: space-around;
+    width: 15vw;
+}
+.Poli h2{
+    font-size: 20px;
+}
+.Poli p{
+    font-size: 20px;
+}
+.lologo{
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+}
